@@ -1,0 +1,99 @@
+body {
+    background: #3a025b;
+    font-family: Arial, sans-serif;
+     margin: 0;
+}
+
+.title {
+    color: #fff;
+    font-size: 2em;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Responsive rules: adjust typography and layout for smaller screens */
+@media (max-width: 1024px) {
+    h1 {
+        font-size: 4em;
+    }
+    .speech {
+        font-size: 1.1em;
+        margin-top: 16px;
+    }
+    .button {
+        width: 180px;
+        height: 46px;
+    }
+}
+
+@media (max-width: 600px) {
+    html, body {
+        font-size: 16px;
+    }
+    body {
+        padding: 20px 12px;
+    }
+    /* Make heading flow naturally and not overlap the paragraph */
+    h1 {
+        position: static;
+        transform: none;
+        left: auto;
+        top: auto;
+        text-align: center;
+        font-size: 2.6rem;
+        line-height: 1.05;
+        margin: 8px 0 12px;
+    }
+    .title {
+        margin-top: 6px;
+    }
+    .speech {
+        font-size: 1rem;
+        margin-top: 8px;
+        padding: 0 6px;
+    }
+    a {
+        margin-top: 18px;
+    }
+    .button {
+        width: 160px;
+        height: 44px;
+        font-size: 0.95rem;
+        border-radius: 28px;
+    }
+    /* Ensure any fixed canvas (if present) doesn't block touches */
+    canvas { display: none !important; }
+}
+
+.speech {
+    color: #fff;
+    font-size: 1.2em;
+    text-align: center;
+    margin-top: 20px;
+    line-height: 1.5;
+}
+
+a {
+    display: block;
+    text-align: center;
+    margin-top: 30px;
+    text-decoration: none;
+}
+
+.button {
+    background-color:  #b56edc;
+    border: none;
+    color: white;
+    width: 200px;
+    height: 50px;
+    text-align: center;
+    font-size: 1em;
+    border-radius: 50px;
+    display: inline-block;
+}
+
+.button:hover {
+    background-color: #6b1c99;
+    cursor: pointer;
+}
+
